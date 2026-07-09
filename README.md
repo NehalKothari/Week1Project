@@ -118,16 +118,41 @@ LoanAmount / Loan_Amount_Term
 
 ---
 
-## 📉 Visualizations
+## 📊 Project Visualizations
 
-The project includes:
+### Loan Amount Distribution
 
-* Histogram
-* Count Plot
-* Box Plot
-* Scatter Plot
-* Correlation Heatmap
+![Loan Amount Distribution](images/loan_amount_distribution.png)
 
+---
+
+### Applicant Income Distribution
+
+![Applicant Income Distribution](images/applicant_income_distribution.png)
+
+---
+
+### Gender Distribution
+
+![Gender Distribution](images/gender_distribution.png)
+
+---
+
+### Loan Amount Boxplot
+
+![Loan Amount Boxplot](images/loan_amount_boxplot.png)
+
+---
+
+### Applicant Income vs Loan Amount
+
+![Applicant Income vs Loan Amount](images/income_vs_loanamount.png)
+
+---
+
+### Correlation Heatmap
+
+![Correlation Heatmap](images/correlation_heatmap.png)
 ---
 
 ## 📁 Project Structure
