@@ -1,7 +1,7 @@
 # Week1Project
-# 🏦 Loan Approval Data Analysis & Feature Engineering
+# Loan Approval Data Analysis & Feature Engineering
 
-## 📌 Project Overview
+## Project Overview
 
 This project focuses on **Exploratory Data Analysis (EDA)**, **Data Cleaning**, **Missing Value Handling**, **Outlier Detection**, and **Feature Engineering** using the Loan Approval Dataset.
 
@@ -9,7 +9,7 @@ The objective is to transform raw loan application data into a clean and well-st
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 * Understand the dataset using Exploratory Data Analysis (EDA)
 * Handle missing values using statistical techniques
@@ -20,7 +20,7 @@ The objective is to transform raw loan application data into a clean and well-st
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 **Dataset Name:** Loan Prediction Dataset
 
@@ -41,7 +41,7 @@ The dataset contains information about loan applicants, including:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * Pandas
@@ -51,7 +51,7 @@ The dataset contains information about loan applicants, including:
 
 ---
 
-## 📊 Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis (EDA)
 
 The following analyses were performed:
 
@@ -67,7 +67,7 @@ The following analyses were performed:
 
 ---
 
-## 🧹 Data Preprocessing
+## Data Preprocessing
 
 ### Missing Value Handling
 
@@ -86,7 +86,7 @@ The following analyses were performed:
 
 ---
 
-## 📈 Outlier Detection
+## Outlier Detection
 
 Outliers were detected using the **Interquartile Range (IQR)** method.
 
@@ -100,7 +100,7 @@ Steps performed:
 
 ---
 
-## ⚙️ Feature Engineering
+## Feature Engineering
 
 Three new features were created:
 
@@ -118,7 +118,7 @@ LoanAmount / Loan_Amount_Term
 
 ---
 
-## 📊 Project Visualizations
+## Project Visualizations
 
 ### Loan Amount Distribution
 
@@ -155,7 +155,7 @@ LoanAmount / Loan_Amount_Term
 ![Correlation Heatmap](images/correlation_heatmap.png)
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Week1Project/
@@ -169,7 +169,7 @@ Week1Project/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository
 
@@ -197,7 +197,7 @@ python project.py
 
 ---
 
-## 📌 Results
+## Results
 
 * Successfully handled missing values.
 * Removed outliers using the IQR method.
@@ -207,7 +207,7 @@ python project.py
 
 ---
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I learned:
 
@@ -221,7 +221,7 @@ Through this project, I learned:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Nehal Kothari**
 
